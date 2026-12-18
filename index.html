@@ -25,31 +25,33 @@
 <b>Contacto:</b> porjo01@gmail.com<br>
 <b>Última actualización:</b> 18 de diciembre de 2026</p>
 
-<p class="nota"><b>Resumen:</b> Vessel Crane Operation es un juego sin cuentas, sin publicidad y sin herramientas de análisis. No recopila ni envía datos personales al desarrollador ni a terceros. Tu progreso (puntos, rango, logros, mejores marcas y ajustes) se guarda únicamente en tu dispositivo.</p>
+<p class="nota"><b>Resumen:</b> Vessel Crane Operation es un juego sin cuentas, sin publicidad y sin herramientas de análisis. Tu progreso (puntos, rango, logros, mejores marcas y ajustes) se guarda en tu dispositivo. Solo si participás en el <b>ranking del desafío diario</b> se envía a un servidor un identificador anónimo, el apodo que elijas y tu puntaje del día (ver punto 3). No se recopilan datos personales como nombre, correo o ubicación.</p>
 
 <h2>1. Qué información maneja la aplicación</h2>
 <ul>
   <li><b>Progreso del juego:</b> experiencia (XP), rango, logros, mejor puntaje, turnos jugados, racha del desafío diario, y si completaste el entrenamiento.</li>
-  <li><b>Ajustes:</b> modo de operación, condiciones, tipo de carga y preferencias elegidas en el menú.</li>
+  <li><b>Ajustes:</b> modo de operación, condiciones, buque, tipo de carga, entorno, idioma, sonido, giroscopio y apodo elegidos en el menú.</li>
+  <li><b>Ranking del desafío diario (opcional, en línea):</b> al terminar un desafío diario se envían un <b>identificador anónimo</b> generado automáticamente (Firebase Authentication anónimo, sin datos personales), el <b>apodo</b> que escribas (hasta 12 caracteres; si no escribís ninguno se usa «Jugador»), tu <b>puntaje</b> del día, tu <b>rango</b> en el juego y la <b>fecha</b> del desafío.</li>
 </ul>
 <p>La aplicación <b>no</b> te pide registrarte y <b>no</b> recopila nombre, correo, ubicación, contactos, fotos, micrófono, identificadores publicitarios ni datos de pago.</p>
 
 <h2>2. Dónde se guarda</h2>
-<p>Los datos anteriores se guardan localmente, en el almacenamiento propio de la aplicación en tu dispositivo. El desarrollador no tiene acceso a ellos. Si desinstalás la aplicación o borrás sus datos desde los ajustes de Android, se eliminan.</p>
+<p>El progreso y los ajustes se guardan localmente, en el almacenamiento propio de la aplicación en tu dispositivo. El desarrollador no tiene acceso a ellos. Si desinstalás la aplicación o borrás sus datos desde los ajustes de Android, se eliminan.</p>
 <p>Android puede incluir los datos de las aplicaciones en la copia de seguridad automática de tu cuenta de Google, según tu configuración. Esa copia la gestiona Google, no el desarrollador, y se rige por la política de privacidad de Google.</p>
 
 <h2>3. Conexión a internet y terceros</h2>
-<p>La versión actual funciona sin conexión: no envía información a ningún servidor, no incluye anuncios, no usa SDK de análisis ni de publicidad y no comparte datos con terceros. La aplicación declara el permiso de acceso a internet porque es necesario para el componente que muestra la interfaz del juego (WebView); la versión actual no lo usa para enviar datos.</p>
-<p>Si en una versión futura se agregan funciones en línea (por ejemplo, un ranking del desafío diario), esta política se actualizará antes y se informará qué datos se envían (por ejemplo, un identificador anónimo, un apodo y el puntaje).</p>
+<p>El juego funciona sin conexión. La única función en línea es el <b>ranking del desafío diario</b>, que usa <b>Google Firebase</b> (Firebase Authentication anónimo y Cloud Firestore, con la base de datos alojada en São Paulo, Brasil) para guardar y mostrar los datos descritos en el punto 1. El apodo y el puntaje son <b>visibles para otros jugadores</b> en la tabla del día; el identificador anónimo no se muestra. No elijas como apodo tu nombre real ni datos personales. Los apodos pasan por un filtro de lenguaje ofensivo.</p>
+<p>La aplicación no incluye anuncios, no usa SDK de análisis ni de publicidad y no vende ni comparte datos con terceros, salvo el proveedor de infraestructura indicado (Google), que procesa los datos según su propia <a href="https://firebase.google.com/support/privacy">política de privacidad</a>. Si no abrís el desafío diario o no tenés conexión, no se envía nada.</p>
+<p>La aplicación usa el <b>sensor de movimiento</b> del dispositivo (giroscopio) únicamente de forma local, para girar la vista cuando activás esa opción; esa información no se guarda ni se envía.</p>
 
 <h2>4. Permisos</h2>
-<p>La aplicación solicita únicamente el permiso de <b>acceso a internet</b>, por la razón indicada en el punto 3. No solicita ubicación, cámara, micrófono, contactos, almacenamiento ni notificaciones. Mantiene la pantalla encendida mientras jugás.</p>
+<p>La aplicación solicita únicamente el permiso de <b>acceso a internet</b>, necesario para el ranking del desafío diario y para el componente que muestra la interfaz del juego (WebView). No solicita ubicación, cámara, micrófono, contactos, almacenamiento ni notificaciones. Mantiene la pantalla encendida mientras jugás.</p>
 
 <h2>5. Menores</h2>
-<p>La aplicación es un simulador de uso general y no recopila información personal de nadie, incluidos los menores de edad.</p>
+<p>La aplicación es un simulador de uso general y no recopila información personal de nadie, incluidos los menores de edad. El ranking solo recibe un identificador anónimo, un apodo libre filtrado y un puntaje.</p>
 
 <h2>6. Tus derechos</h2>
-<p>Como no recopilamos datos personales, no tenemos información tuya que consultar, rectificar o eliminar. Para borrar tu progreso podés usar «Borrar datos» en los ajustes de Android o desinstalar la aplicación.</p>
+<p>No recopilamos datos personales que te identifiquen. Para borrar tu progreso local podés usar «Borrar datos» en los ajustes de Android o desinstalar la aplicación. Los puntajes enviados al ranking están asociados a un identificador anónimo y se conservan mientras el servicio esté activo; si querés que se elimine una entrada tuya del ranking (indicando el apodo y la fecha), escribí a porjo01@gmail.com y la borraremos.</p>
 
 <h2>7. Cambios en esta política</h2>
 <p>Si esta política cambia, se publicará la versión nueva en esta misma página con su fecha de actualización.</p>
@@ -68,31 +70,33 @@
 <b>Contact:</b> porjo01@gmail.com<br>
 <b>Last updated:</b> December 18, 2026</p>
 
-<p class="nota"><b>Summary:</b> Vessel Crane Operation is a game with no accounts, no advertising and no analytics tools. It does not collect or send personal data to the developer or to third parties. Your progress (points, rank, achievements, best scores and settings) is stored only on your device.</p>
+<p class="nota"><b>Summary:</b> Vessel Crane Operation is a game with no accounts, no advertising and no analytics tools. Your progress (points, rank, achievements, best scores and settings) is stored on your device. Only if you take part in the <b>daily-challenge leaderboard</b> are an anonymous identifier, the nickname you choose and your score for the day sent to a server (see section 3). No personal data such as name, email or location is collected.</p>
 
 <h2>1. What information the app handles</h2>
 <ul>
   <li><b>Game progress:</b> experience points (XP), rank, achievements, best score, shifts played, daily-challenge streak, and whether you completed the tutorial.</li>
-  <li><b>Settings:</b> operating mode, conditions, cargo type and other preferences chosen in the menu.</li>
+  <li><b>Settings:</b> operating mode, conditions, vessel, cargo type, environment, language, sound, gyroscope and nickname chosen in the menu.</li>
+  <li><b>Daily-challenge leaderboard (optional, online):</b> when you finish a daily challenge, an automatically generated <b>anonymous identifier</b> (anonymous Firebase Authentication, no personal data), the <b>nickname</b> you type (up to 12 characters; "Player" if you type none), your <b>score</b> for the day, your in-game <b>rank</b> and the <b>date</b> of the challenge are sent.</li>
 </ul>
 <p>The app does <b>not</b> ask you to sign up and does <b>not</b> collect your name, email, location, contacts, photos, microphone, advertising identifiers or payment data.</p>
 
 <h2>2. Where it is stored</h2>
-<p>This data is stored locally in the app's own storage on your device. The developer has no access to it. If you uninstall the app or clear its data in Android settings, it is deleted.</p>
+<p>Progress and settings are stored locally in the app's own storage on your device. The developer has no access to them. If you uninstall the app or clear its data in Android settings, it is deleted.</p>
 <p>Android may include app data in the automatic backup of your Google account, depending on your settings. That backup is managed by Google, not by the developer, and is governed by Google's privacy policy.</p>
 
 <h2>3. Internet access and third parties</h2>
-<p>The current version works offline: it does not send information to any server, contains no ads, uses no analytics or advertising SDKs, and shares no data with third parties. The app declares the internet permission because the component that renders the game interface (WebView) requires it; the current version does not use it to send data.</p>
-<p>If online features are added in a future version (for example, a daily-challenge leaderboard), this policy will be updated first and will state what data is sent (for example, an anonymous identifier, a nickname and the score).</p>
+<p>The game works offline. The only online feature is the <b>daily-challenge leaderboard</b>, which uses <b>Google Firebase</b> (anonymous Firebase Authentication and Cloud Firestore, with the database hosted in São Paulo, Brazil) to store and display the data described in section 1. The nickname and score are <b>visible to other players</b> in the day's table; the anonymous identifier is not shown. Do not use your real name or personal information as a nickname. Nicknames go through an offensive-language filter.</p>
+<p>The app contains no ads, uses no analytics or advertising SDKs, and neither sells nor shares data with third parties, other than the infrastructure provider named above (Google), which processes the data under its own <a href="https://firebase.google.com/support/privacy">privacy policy</a>. If you do not open the daily challenge or you are offline, nothing is sent.</p>
+<p>The app uses the device's <b>motion sensor</b> (gyroscope) only locally, to turn the view when you enable that option; that information is neither stored nor sent.</p>
 
 <h2>4. Permissions</h2>
-<p>The app requests only the <b>internet access</b> permission, for the reason given in section 3. It does not request location, camera, microphone, contacts, storage or notifications. It keeps the screen on while you play.</p>
+<p>The app requests only the <b>internet access</b> permission, needed for the daily-challenge leaderboard and for the component that renders the game interface (WebView). It does not request location, camera, microphone, contacts, storage or notifications. It keeps the screen on while you play.</p>
 
 <h2>5. Children</h2>
-<p>The app is a general-audience simulator and does not collect personal information from anyone, including children.</p>
+<p>The app is a general-audience simulator and does not collect personal information from anyone, including children. The leaderboard only receives an anonymous identifier, a filtered free-text nickname and a score.</p>
 
 <h2>6. Your rights</h2>
-<p>Because we do not collect personal data, we hold no information about you to access, correct or delete. To erase your progress, use "Clear data" in Android settings or uninstall the app.</p>
+<p>We do not collect personal data that identifies you. To erase your local progress, use "Clear data" in Android settings or uninstall the app. Scores sent to the leaderboard are tied to an anonymous identifier and are kept while the service is active; if you want an entry of yours removed from the leaderboard (tell us the nickname and date), write to porjo01@gmail.com and we will delete it.</p>
 
 <h2>7. Changes to this policy</h2>
 <p>If this policy changes, the new version will be published on this same page with its update date.</p>
